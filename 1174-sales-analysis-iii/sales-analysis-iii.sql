@@ -7,6 +7,6 @@ from product as p
         on p.product_id = s.product_id
 group by 1, 2
 having
-    min(sale_date) between '2019-01-01' and '2019-03-31' and
-    max(sale_date) between '2019-01-01' and '2019-03-31'
+    min(sale_date) >= '2019-01-01' and
+    max(sale_date) <= '2019-03-31'
 ;
